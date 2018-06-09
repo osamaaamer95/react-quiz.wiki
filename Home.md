@@ -2,5 +2,5 @@
 
 ## To run the app
 
-`yarn`
-`yarn start`
+*`yarn`
+*`yarn start`
